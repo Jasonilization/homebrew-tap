@@ -1,6 +1,6 @@
 cask "ghostbusters" do
-  version "1.0.0"
-  sha256 "b5fbd4a1d7befd9448434e0296bbe4b1343098a6c1a01b66bccc73d75d35a2ca"
+  version "1.0.1"
+  sha256 "7b05e994d941aaf1e5714a7686d7b912f246548dd0dac41290f78b202ce98a97"
 
   url "https://github.com/Jasonilization/Ghostbusters/releases/download/v#{version}/Ghostbusters-#{version}.zip"
   name "Ghostbusters"
